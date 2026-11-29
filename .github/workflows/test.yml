@@ -5,9 +5,24 @@ permissions:
 on:
   push:
     branches:
-      "*"
-    tags-ignore:
-      - '\d+.\d+.\d+'
+      - main
+    paths:
+      - Gemfile
+      - Gemfile.lock
+      - "bin/**"
+      - "lib/**"
+      - "public/**"
+      - "sections/**"
+      - "views/**"
+  pull_request:
+    paths:
+      - Gemfile
+      - Gemfile.lock
+      - "bin/**"
+      - "lib/**"
+      - "public/**"
+      - "sections/**"
+      - "views/**"
 
 jobs:
   test:
