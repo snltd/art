@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 source 'https://rubygems.org'
-gem 'addressable', '~> 2.8'
+gem 'addressable', '~> 2.10'
 gem 'kramdown', '~> 2.4'
 gem 'kramdown-parser-gfm', '~> 1.1'
 gem 'puma', '~> 8.1'
