@@ -11,7 +11,7 @@ gem 'sinatra', '~> 4.0'
 gem 'slim', '~> 5.2'
 
 gem 'minitest', '~> 6.0', group: :development
-gem 'nokogiri', '~> 1.16', group: :development
+gem 'nokogiri', '~> 1.19', group: :development
 gem 'rack-test', '~> 2.1', group: :development
 gem 'rubocop', '~> 1.60', group: :development
 gem 'rubocop-minitest', '~> 0.34', group: :development
